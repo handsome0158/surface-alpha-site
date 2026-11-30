@@ -125,7 +125,7 @@
     var grid = $('#projectGrid');
     if (!grid) return;
     grid.innerHTML = PROJECTS.map(function (p, i) {
-      var no = String(i + 1).padStart(2, '0');
+      var no = String(p.caseNumber || i + 1).padStart(2, '0');
       return '<article class="project-card">' +
         '<div class="project-media">' + coverHTML(p, 'project-cover') + '</div>' +
         '<div class="project-body">' +
