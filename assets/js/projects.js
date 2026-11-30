@@ -11,13 +11,13 @@
 window.SA_PROJECTS = [
   {
     id: 'project-1',
-    category: 'Elevator Surface Protection',
-    title: '경기 기업 사옥 승강기 표면보호',
+    category: 'PEARL ABYSS HEADQUARTERS — ELEVATOR SURFACE PROTECTION',
+    title: '펄어비스 본사 사옥 승강기',
     summary: '최초 1대 샘플 시공 후 품질 만족으로 10대 추가 시공',
     highlight: '한 대의 시공 품질이, 열 대의 추가 시공으로 이어졌습니다.',
     material: '스테인리스 승강기 내부 마감재',
-    siteType: '경기도 과천시 기업 사옥',
-    scale: '총 11대 (공용 3대 · 직원용 8대)',
+    siteType: '경기도 과천시 펄어비스 본사 사옥',
+    scale: '승강기 11개 호기 (초도 1개 호기 · 추가 10개 호기)',
     challenge: '이용과 이동이 잦은 사옥 승강기의 스테인리스 내부 마감재를 보호하면서, 여러 대에 걸쳐 균일한 시공 품질을 확보하는 것이 중요했습니다.',
     solution: '최초 1대에 보호필름을 샘플 시공해 품질을 확인받은 뒤, 공용 승강기 2대와 직원용 승강기 8대에 추가 시공했습니다.',
     process: [
@@ -34,9 +34,9 @@ window.SA_PROJECTS = [
     story: [
       {
         title: '프로젝트 소개',
-        description: '경기도 과천시 기업 사옥의 스테인리스 승강기 내부 마감재에 표면보호필름을 시공했습니다. 샘플 시공으로 확인한 품질이 추가 10대 시공으로 이어져 총 11대를 마무리했습니다.',
+        description: '경기도 과천시 펄어비스 본사 사옥의 스테인리스 승강기 내부 마감재에 표면보호필름을 시공했습니다. 초도 시공으로 확인한 품질을 바탕으로 추가 10개 호기까지 총 11개 호기를 마무리했습니다.',
         photos: [
-          { src: 'assets/images/projects/project-1/01-overview-elevator-bank.jpg', caption: '사옥 승강기 공용부 전경' },
+          { src: 'assets/images/projects/project-1/01-overview-elevator-bank.jpg', caption: '펄어비스 본사 사옥 승강기 공용부 전경' },
           { src: 'assets/images/projects/project-1/02-overview-elevator-corridor.jpg', caption: '승강기 주변 내부 전경' }
         ]
       },
@@ -78,22 +78,22 @@ window.SA_PROJECTS = [
   },
   {
     id: 'project-2',
-    category: '승강기 협력 시공 · 표면보호',
-    title: '서울 기업 사옥 승강기 표면보호',
+    category: 'HYUNDAI DEPARTMENT STORE GROUP HEADQUARTERS — ELEVATOR SURFACE PROTECTION',
+    title: '현대백화점그룹 본사 사옥 승강기',
     summary: '최초 1대 시공 후 품질을 인정받아 총 4대로 확대 시공한 기업 사옥 프로젝트',
     highlight: '한 대의 시공으로 인정받은 품질, 네 대의 완성으로 증명한 기술력',
     material: '승강기 내부 스테인리스 마감재',
-    siteType: '서울특별시 기업 업무시설',
-    scale: '공용 승강기 1대 · 직원용 승강기 3대',
+    siteType: '서울특별시 현대백화점그룹 본사 사옥',
+    scale: '승강기 4개 호기 (초도 1개 호기 · 추가 3개 호기)',
     challenge: '승강기 내부 스테인리스 표면과 각 마감 구조에 맞춰 보호필름을 시공하고, 조작 버튼과 복잡한 부위를 세밀하게 마감해야 했습니다.',
-    solution: '승강기 협력사와 공용 승강기 1대를 먼저 시공한 후, 품질 확인을 거쳐 직원용 승강기 3대를 추가 시공했습니다.',
+    solution: '현대엘리베이터와 협업해 공용 승강기 1개 호기를 먼저 시공한 후, 품질 확인을 거쳐 직원용 승강기 3개 호기를 추가 시공했습니다.',
     process: [
       '주차장에서 로비로 연결되는 공용 승강기 1대 시공',
       '스테인리스 표면과 구조에 맞춰 보호필름 부착',
       '조작 버튼과 복잡한 부위 정밀 핸드커팅',
       '직원용 승강기 3대 추가 시공 및 마감 확인'
     ],
-    result: '승강기 협력사와 함께 총 4대의 승강기 표면보호 시공을 완료했습니다. 정밀한 수작업과 세심한 마감으로 현장 요구에 맞는 결과물을 완성했습니다.',
+    result: '현대엘리베이터와 협업해 총 4개 호기의 승강기 표면보호 시공을 완료했습니다. 정밀한 수작업과 세심한 마감으로 현장 요구에 맞는 결과물을 완성했습니다.',
     client: '',
     naturalImages: true,
     photos: [
@@ -102,7 +102,7 @@ window.SA_PROJECTS = [
     story: [
       {
         title: '프로젝트 소개',
-        description: '서울특별시 기업 업무시설의 승강기 표면보호 프로젝트입니다. 승강기 협력사와 공용 승강기 1대를 먼저 시공한 뒤 품질 확인을 거쳐 직원용 승강기 3대를 추가해 총 4대를 완성했습니다. 소재의 특성과 현장 구조를 고려한 정밀 시공과 세심한 마감에 집중했습니다.',
+        description: '서울특별시 현대백화점그룹 본사 사옥의 승강기 표면보호 프로젝트입니다. 현대엘리베이터와 협업해 공용 승강기 1개 호기를 먼저 시공한 뒤 품질 확인을 거쳐 직원용 승강기 3개 호기를 추가해 총 4개 호기를 완성했습니다. 소재의 특성과 현장 구조를 고려한 정밀 시공과 세심한 마감에 집중했습니다.',
         photos: [
           { src: 'assets/images/projects/project-2/hdept-case02-02-elevator-lobby.jpg', caption: '현장 승강기 로비' }
         ]
@@ -156,12 +156,12 @@ window.SA_PROJECTS = [
   },
   {
     id: 'project-3',
-    category: '신규 교체 승강기 표면보호',
-    title: '서울 기업 업무시설 승강기 표면보호',
+    category: 'SEAH AINS BUILDING — ELEVATOR SURFACE PROTECTION',
+    title: '세아아인스빌딩 승강기',
     summary: '새롭게 교체한 승강기의 유지관리와 표면 손상 예방을 위해 진행한 정밀 보호필름 시공 프로젝트',
     highlight: '새롭게 교체한 승강기, 그 가치를 오래도록 보호하다.',
     material: '신규 교체 승강기 내부 스테인리스 마감재',
-    siteType: '서울특별시 기업 업무시설',
+    siteType: '서울특별시 세아아인스빌딩',
     scale: '승강기 총 3대',
     challenge: '승강기를 새롭게 교체한 뒤 내부 스테인리스 마감재의 유지관리와 장기적인 표면 손상 예방이 필요한 상황이었습니다. 기업 시설에 요구되는 시공 품질과 완성도를 확보하는 것도 중요한 과제였습니다.',
     solution: '현장 담당자와 여러 차례 사전 미팅을 진행해 요구사항을 확인한 후, 교체된 승강기 내부 스테인리스 마감재에 보호필름을 정밀하게 시공했습니다.',
@@ -180,7 +180,7 @@ window.SA_PROJECTS = [
     story: [
       {
         title: '프로젝트 소개',
-        description: '서울특별시 기업 업무시설의 신규 교체 승강기 표면보호 프로젝트입니다. 현장 담당자와 여러 차례 미팅을 진행해 유지관리와 표면 손상 예방에 대한 요구사항을 확인했습니다.',
+        description: '서울특별시 세아아인스빌딩의 신규 교체 승강기 표면보호 프로젝트입니다. 현장 담당자와 여러 차례 미팅을 진행해 유지관리와 표면 손상 예방에 대한 요구사항을 확인했습니다.',
         photos: [
           { src: 'assets/images/projects/project-3/sgroup-case03-02-elevator-lobby.jpg', caption: '승강기 로비 전경' }
         ]
@@ -314,11 +314,11 @@ window.SA_PROJECTS = [
   {
     id: 'project-5',
     category: 'POONGMOON HIGH SCHOOL — ELEVATOR SURFACE PROTECTION',
-    title: '강남 풍문고등학교',
+    title: '강남 풍문고등학교 승강기',
     summary: '교육시설 승강기 2대 표면보호 시공',
     highlight: '최초 1대 시공 후 만족을 바탕으로 추가 1대 의뢰',
     material: '승강기 표면보호 필름',
-    siteType: '서울 강남구 교육시설',
+    siteType: '서울 강남구 풍문고등학교 교육시설',
     scale: '승강기 총 2대',
     projectFacts: [
       ['PROJECT TYPE', 'Educational Facility'],
@@ -330,7 +330,7 @@ window.SA_PROJECTS = [
       { src: 'assets/images/projects/project-5/cover-completed-elevator.webp', caption: '시공 완료된 승강기 내부' }
     ],
     overviewTitle: '교육시설 승강기 표면보호',
-    overview: '학생과 교직원의 이용이 많은 교육시설의 승강기 표면을 보호하고 쾌적한 시설 환경을 유지하기 위해 진행된 프로젝트입니다.',
+    overview: '학생과 교직원의 이용이 많은 강남 풍문고등학교 교육시설의 승강기 표면을 보호하고 쾌적한 시설 환경을 유지하기 위해 진행된 프로젝트입니다.',
     challenge: '학생과 교직원의 이용이 많은 환경에서 승강기 표면을 보호하고 시설을 쾌적하게 유지하는 것이 과제였습니다.',
     solution: '최초 1대의 승강기 보호필름 시공 후 작업 결과에 대한 높은 만족도를 바탕으로 추가 1대의 시공을 의뢰받았습니다.',
     process: [
@@ -381,7 +381,7 @@ window.SA_PROJECTS = [
   {
     id: 'project-6',
     category: 'KOREA UNIVERSITY ALUMNI HALL — ELEVATOR SURFACE PROTECTION',
-    title: '고려대학교 교우회관',
+    title: '고려대학교 교우회관 승강기',
     summary: '교육 및 기관시설 승강기 1대 표면보호 시공',
     highlight: '까다로운 공사 절차와 제한된 일정에 맞춘 정밀 시공',
     material: '승강기 표면보호 필름',
