@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://handsome0158.github.io/surface-alpha-site/sitemap.xml
+Sitemap: https://surfacealpha.co.kr/sitemap.xml
